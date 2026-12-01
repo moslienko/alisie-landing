@@ -10,6 +10,22 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    "slug": "sleep-seasons-winter-summer",
+    "title": "How Your Winter Nights Differ From Summer",
+    "description": "Your nights really do change with the seasons. Winter brings longer sleep and more REM, yet fewer remembered dreams - and why you can only see your own pattern across a year.",
+    "pubDate": "2026-12-01",
+    "lang": "en",
+    "cover": "sleep-seasons-winter-summer"
+  },
+  {
+    "slug": "sezonnost-sna",
+    "title": "Сезонность сна - зима против лета",
+    "description": "Ночи и правда меняются от сезона к сезону: зимой сон и REM-фаза длиннее, а снов наутро помнится меньше. Почему так - и почему свою сезонность видно только за год.",
+    "pubDate": "2026-12-01",
+    "lang": "ru",
+    "cover": "sleep-seasons-winter-summer"
+  },
+  {
     "slug": "video-games-lucid-dreams",
     "title": "Can Video Games Help You Have Lucid Dreams?",
     "description": "Gamers sometimes report more lucid dreams, but the findings are mixed. See what VR research has found and what to look for in your own dream journal.",

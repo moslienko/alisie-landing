@@ -38,6 +38,36 @@
   </url>
   <!-- BLOG:START (auto-generated) -->
   <url>
+    <loc>https://alisie.app/blog/sleep-seasons-winter-summer/</loc>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/_covers/sleep-seasons-winter-summer.png</image:loc>
+      <image:title>How Your Winter Nights Differ From Summer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/sleep-seasons-winter-summer/rem-sleep-by-month-dark.png</image:loc>
+      <image:title>Bar chart of REM sleep by month: about 100 minutes in January, around 95 in February, dropping to about 72 by April and 70 by June (Seidler et al. 2023, Berlin polysomnography).</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/sleep-seasons-winter-summer/winter-vs-summer-sleep-dark.png</image:loc>
+      <image:title>Winter versus summer at a glance: REM sleep about 30 minutes longer in winter (significant, p=0.009), total sleep up to 60 minutes longer in winter but not statistically significant, and dream recall lower in winter.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisie.app/ru/blog/sezonnost-sna/</loc>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/_covers/sleep-seasons-winter-summer.png</image:loc>
+      <image:title>Сезонность сна - зима против лета</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/sezonnost-sna/rem-son-po-mesyacam-dark.png</image:loc>
+      <image:title>Столбчатая диаграмма REM-сна по месяцам: около 100 минут в январе, примерно 95 в феврале, снижение до 72 к апрелю и 70 к июню (Зайдлер и др., 2023, полисомнография, Берлин).</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/sezonnost-sna/zima-vs-leto-son-dark.png</image:loc>
+      <image:title>Зима против лета в одном взгляде: REM-сон примерно на 30 минут длиннее зимой (значимо, p=0,009), общий сон зимой до 60 минут длиннее, но статистически незначимо, запоминание снов зимой ниже.</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://alisie.app/blog/video-games-lucid-dreams/</loc>
     <image:image>
       <image:loc>https://alisie.app/blog-img/_covers/video-games-lucid-dreams.png</image:loc>
