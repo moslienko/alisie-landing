@@ -38,6 +38,28 @@
   </url>
   <!-- BLOG:START (auto-generated) -->
   <url>
+    <loc>https://alisie.app/blog/rem-vs-nrem-dreams/</loc>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/_covers/rem-vs-nrem-dreams.png</image:loc>
+      <image:title>How Do REM and NREM Dreams Differ?</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/rem-vs-nrem-dreams/rem-nrem-equal-length-dark.png</image:loc>
+      <image:title>Among dream reports of comparable length, the study found similar story continuity in REM and NREM and more character details per episode in REM.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisie.app/ru/blog/sny-v-rem-i-nrem/</loc>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/_covers/rem-vs-nrem-dreams.png</image:loc>
+      <image:title>Чем сны в REM отличаются от снов в NREM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://alisie.app/blog-img/sny-v-rem-i-nrem/ravnaya-dlina-rasskazov-dark.png</image:loc>
+      <image:title>У рассказов о снах из REM и NREM одинаковой длины связность сюжета сопоставима. В REM на эпизод приходится больше подробностей о героях.</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://alisie.app/blog/sleep-seasons-winter-summer/</loc>
     <image:image>
       <image:loc>https://alisie.app/blog-img/_covers/sleep-seasons-winter-summer.png</image:loc>

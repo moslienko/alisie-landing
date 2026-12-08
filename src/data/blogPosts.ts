@@ -10,6 +10,22 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    "slug": "rem-vs-nrem-dreams",
+    "title": "How Do REM and NREM Dreams Differ?",
+    "description": "A dream can carry the same theme through REM and NREM sleep. See what changes when researchers compare accounts of equal length and how dream memories shift overnight.",
+    "pubDate": "2026-12-08",
+    "lang": "en",
+    "cover": "rem-vs-nrem-dreams"
+  },
+  {
+    "slug": "sny-v-rem-i-nrem",
+    "title": "Чем сны в REM отличаются от снов в NREM",
+    "description": "Чем различаются сны в REM и NREM, как одна тема возвращается в разных фазах и что показывает сравнение рассказов о снах одинаковой длины.",
+    "pubDate": "2026-12-08",
+    "lang": "ru",
+    "cover": "rem-vs-nrem-dreams"
+  },
+  {
     "slug": "sleep-seasons-winter-summer",
     "title": "How Your Winter Nights Differ From Summer",
     "description": "Your nights really do change with the seasons. Winter brings longer sleep and more REM, yet fewer remembered dreams - and why you can only see your own pattern across a year.",
