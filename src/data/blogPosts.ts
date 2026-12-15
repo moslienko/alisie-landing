@@ -10,6 +10,22 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    "slug": "teeth-falling-out-dream",
+    "title": "Dreams About Teeth Falling Out",
+    "description": "The one study to test this dream found it tracked jaw tension, not psychological distress. What that explains, what it doesn't, and why dream dictionaries fail here.",
+    "pubDate": "2026-12-15",
+    "lang": "en",
+    "cover": "teeth-falling-out-dream"
+  },
+  {
+    "slug": "son-pro-vypadenie-zubov",
+    "title": "Сон про выпадение зубов",
+    "description": "Единственная научная проверка этого сна нашла связь не с психикой, а с напряжением в челюсти. Что это объясняет, чего не объясняет и почему сонник тут бессилен.",
+    "pubDate": "2026-12-15",
+    "lang": "ru",
+    "cover": "teeth-falling-out-dream"
+  },
+  {
     "slug": "rem-vs-nrem-dreams",
     "title": "How Do REM and NREM Dreams Differ?",
     "description": "A dream can carry the same theme through REM and NREM sleep. See what changes when researchers compare accounts of equal length and how dream memories shift overnight.",
